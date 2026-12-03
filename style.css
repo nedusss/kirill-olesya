@@ -186,7 +186,7 @@ body:has(.envelope-intro[open]) { overflow: hidden; }
   background:
     linear-gradient(to bottom right, transparent 49.3%, #b564703b 49.7%, #21060ca0 50.2%, transparent 50.8%) bottom right / 100% 100% no-repeat,
     linear-gradient(to bottom left, transparent 49.3%, #b564703b 49.7%, #21060ca0 50.2%, transparent 50.8%) bottom right / 100% 100% no-repeat,
-    url(assets/envelope-wine-lace.jpg) 50% 67% / 103% auto;
+    url(assets/envelope-wine-lace.webp) 50% 67% / 103% auto;
 }
 .envelope-flap {
   bottom: auto;
@@ -196,7 +196,7 @@ body:has(.envelope-intro[open]) { overflow: hidden; }
 }
 .envelope-flap::before {
   content: "";
-  background: url(assets/envelope-wine-lace.jpg) 50% 41% / 103% auto;
+  background: url(assets/envelope-wine-lace.webp) 50% 41% / 103% auto;
   clip-path: url(#envelope-lace-edge);
 }
 .envelope-seal {
@@ -215,38 +215,12 @@ body:has(.envelope-intro[open]) { overflow: hidden; }
   font: clamp(.9rem, 4vw, 1.18rem)/1 Georgia, serif;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .envelope-button, .envelope-flap, .envelope-seal { transition: transform .62s cubic-bezier(.27,.65,.25,1), opacity .32s ease; }
+  .envelope-button, .envelope-flap, .envelope-seal { transition: transform .4s cubic-bezier(.27,.65,.25,1), opacity .22s ease; }
   .envelope-button:hover:not(:disabled) { transform: translateY(-4px); }
   .envelope-intro.is-opening .envelope-flap { transform: rotateX(155deg); }
   .envelope-intro.is-opening .envelope-seal { opacity: 0; transform: translate(-50%, -75%) scale(.7); }
-  .envelope-intro.is-opening { animation: envelope-fade .32s .58s both; }
+  .envelope-intro.is-opening { animation: envelope-fade .21s .34s both; }
   @keyframes envelope-fade { to { opacity: 0; } }
-}
-
-.music-toggle {
-  display: grid;
-  place-items: center;
-  position: fixed;
-  z-index: 4;
-  right: max(1rem, env(safe-area-inset-right));
-  bottom: max(1rem, env(safe-area-inset-bottom));
-  width: 2.85rem;
-  height: 2.85rem;
-  padding: 0;
-  border: 1px solid #64162875;
-  border-radius: 50%;
-  background: var(--paper);
-  color: var(--wine);
-  box-shadow: 0 .22rem .75rem #35131d38;
-  font: 1.4rem/1 Georgia, serif;
-  cursor: pointer;
-}
-.music-toggle[hidden], .music-toggle.is-playing span { display: none; }
-.music-toggle.is-playing::before {
-  content: "";
-  width: .66rem;
-  height: .85rem;
-  border-inline: .2rem solid currentColor;
 }
 
 .hero {
@@ -285,7 +259,7 @@ body:has(.envelope-intro[open]) { overflow: hidden; }
   position: absolute;
   inset: 0;
   border: var(--lace-inset) solid transparent;
-  border-image: url(assets/burgundy-lace.webp) 16% 13.6% 17.2% 16.2% round;
+  border-image: url(assets/portrait-lace.webp) 16% 13.6% 17.2% 16.2% round;
   pointer-events: none;
 }
 .portrait img {
@@ -630,6 +604,18 @@ body:has(.envelope-intro[open]) { overflow: hidden; }
   padding: 2.75rem 1rem 2.85rem;
   font: 400 clamp(1.25rem, 5.4vw, 1.95rem)/1.35 var(--display);
   text-transform: uppercase;
+}
+.music-toggle {
+  margin-top: .75rem;
+  min-height: 2.75rem;
+  padding: .5rem .75rem;
+  border: 0;
+  background: transparent;
+  color: var(--white);
+  font: .85rem/1.25 var(--sans);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+  cursor: pointer;
 }
 .signature::before, .signature::after {
   content: "";

@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Приглашение на свадьбу Кирила и Олеси, 6 февраля 2027 года.">
   <title>Кирил и Олеся · 06.02.2027</title>
-  <link rel="stylesheet" href="style.css?v=20261203">
-  <script src="invitation.js?v=20261203-rsvp" defer></script>
+  <link rel="preload" href="assets/envelope-wine-lace.webp" as="image">
+  <link rel="stylesheet" href="style.css?v=20261203-fast">
+  <script src="invitation.js?v=20261203-fast" defer></script>
 </head>
 <body>
   <dialog class="envelope-intro" aria-labelledby="envelope-title">
@@ -27,10 +28,6 @@
     </div>
   </dialog>
   <audio id="wedding-music" src="assets/perfect-piano-cello.mp3" preload="none" loop></audio>
-  <button class="music-toggle" type="button" aria-label="Включить музыку" hidden>
-    <span aria-hidden="true">♫</span>
-  </button>
-  <span class="sr-only" id="music-status" role="status"></span>
   <a class="skip" href="#invitation">Перейти к приглашению</a>
   <header class="masthead">
     <nav aria-label="Разделы приглашения">
@@ -44,7 +41,7 @@
     <section class="hero" aria-labelledby="main-title">
       <h1 id="main-title" tabindex="-1"><span>Наш</span><strong>Свадебный</strong><span>день</span></h1>
       <figure class="portrait">
-        <img src="assets/kirill-olesya.jpg" alt="Кирил и Олеся вместе" width="959" height="1279" fetchpriority="high">
+        <img src="assets/kirill-olesya.webp" alt="Кирил и Олеся вместе" width="750" height="1000" decoding="async">
       </figure>
       <div class="hero-copy">
         <p class="names">Кирил <span aria-hidden="true">♥</span><span class="sr-only">и</span> Олеся</p>
@@ -175,6 +172,8 @@
     </div>
     <footer class="signature wine">
       <p>С любовью,<br>Кирил и Олеся</p>
+      <button class="music-toggle" type="button" hidden>Включить музыку</button>
+      <span class="sr-only" id="music-status" role="status"></span>
     </footer>
   </main>
 </body>

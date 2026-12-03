@@ -12,8 +12,7 @@ function playMusic() {
 }
 
 function updateMusicButton() {
-  musicToggle.classList.toggle("is-playing", !music.paused);
-  musicToggle.setAttribute("aria-label", music.paused ? "Включить музыку" : "Поставить музыку на паузу");
+  musicToggle.textContent = music.paused ? "Включить музыку" : "Поставить музыку на паузу";
 }
 
 musicToggle.hidden = false;
@@ -46,7 +45,7 @@ if (typeof envelopeIntro.showModal === "function" && (!location.hash || location
     }
 
     envelopeIntro.classList.add("is-opening");
-    setTimeout(openInvitation, 900);
+    setTimeout(openInvitation, 550);
   }, { once: true });
 }
 
@@ -102,10 +101,12 @@ const timelineViewBox = timelineThread.querySelector("svg").viewBox.baseVal;
 const timelineLength = timelinePath.getTotalLength();
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 let timelineFrame = 0;
+let lastTimelineProgress;
 
 function drawTimeline() {
   timelineFrame = 0;
   if (reduceMotion.matches) {
+    lastTimelineProgress = undefined;
     timelineThread.style.removeProperty("--thread-offset");
     timelineThread.classList.remove("is-drawing");
     return;
@@ -113,6 +114,8 @@ function drawTimeline() {
 
   const { top, height } = timelineThread.getBoundingClientRect();
   const progress = Math.min(1, Math.max(0, (innerHeight * .8 - top) / height));
+  if (progress === lastTimelineProgress) return;
+  lastTimelineProgress = progress;
   timelineThread.style.setProperty("--thread-offset", 1 - progress);
   timelineThread.classList.toggle("is-drawing", progress > 0);
   if (progress === 0) return;
