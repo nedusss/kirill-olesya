@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Приглашение на свадьбу Кирила и Олеси, 6 февраля 2027 года.">
+  <title>Кирил и Олеся · 06.02.2027</title>
+  <link rel="stylesheet" href="style.css?v=20261203">
+  <script src="invitation.js?v=20261203-rsvp" defer></script>
+</head>
+<body>
+  <dialog class="envelope-intro" aria-labelledby="envelope-title">
+    <svg class="envelope-flap-shape" width="0" height="0" aria-hidden="true">
+      <defs>
+        <clipPath id="envelope-lace-edge" clipPathUnits="objectBoundingBox">
+          <path d="M0 0H1C.996 .086 .982 .12 .97 .13C.967 .188 .949 .225 .93 .234C.924 .296 .903 .331 .881 .339C.869 .405 .842 .442 .817 .453C.801 .519 .77 .553 .742 .565C.72 .634 .683 .666 .655 .674C.628 .731 .588 .765 .553 .778C.539 .817 .52 .852 .5 .865C.48 .852 .461 .817 .447 .778C.412 .765 .372 .731 .345 .674C.317 .666 .28 .634 .258 .565C.23 .553 .199 .519 .183 .453C.158 .442 .131 .405 .119 .339C.097 .331 .076 .296 .07 .234C.051 .225 .033 .188 .03 .13C.018 .12 .004 .086 0 0Z"/>
+        </clipPath>
+      </defs>
+    </svg>
+    <div class="envelope-content">
+      <h2 id="envelope-title" tabindex="-1" autofocus>Вам пришло<br>приглашение</h2>
+      <button class="envelope-button" type="button" aria-label="Открыть приглашение" aria-describedby="envelope-hint">
+        <span class="envelope-flap" aria-hidden="true"></span>
+        <span class="envelope-seal" aria-hidden="true">♥</span>
+      </button>
+      <p id="envelope-hint">Нажмите на конверт, чтобы открыть</p>
+    </div>
+  </dialog>
+  <audio id="wedding-music" src="assets/perfect-piano-cello.mp3" preload="none" loop></audio>
+  <button class="music-toggle" type="button" aria-label="Включить музыку" hidden>
+    <span aria-hidden="true">♫</span>
+  </button>
+  <span class="sr-only" id="music-status" role="status"></span>
+  <a class="skip" href="#invitation">Перейти к приглашению</a>
+  <header class="masthead">
+    <nav aria-label="Разделы приглашения">
+      <a href="#date">Дата</a>
+      <a href="#venue">Локация</a>
+      <a href="#schedule">Программа</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="main-title">
+      <h1 id="main-title" tabindex="-1"><span>Наш</span><strong>Свадебный</strong><span>день</span></h1>
+      <figure class="portrait">
+        <img src="assets/kirill-olesya.jpg" alt="Кирил и Олеся вместе" width="959" height="1279" fetchpriority="high">
+      </figure>
+      <div class="hero-copy">
+        <p class="names">Кирил <span aria-hidden="true">♥</span><span class="sr-only">и</span> Олеся</p>
+        <time class="hero-date" datetime="2027-02-06">06.02.2027</time>
+        <p class="hero-note">Любовь — это выбор, который мы делаем каждый день. В этот особенный день мы скажем «да» друг другу перед теми, кто нам дороже всего.</p>
+      </div>
+    </section>
+
+    <section class="welcome wine" id="invitation" aria-labelledby="welcome-title">
+      <div class="small-heart" aria-hidden="true">♥</div>
+      <h2 id="welcome-title">Дорогие родные и друзья!</h2>
+      <p>Мы приглашаем вас разделить с нами день, в который мы станем семьёй. Нам будет очень радостно провести его вместе с вами.</p>
+    </section>
+
+    <section class="calendar-section section-pad" id="date" aria-labelledby="month-title">
+      <div class="calendar">
+        <div class="calendar-heading"><h2 id="month-title">Февраль</h2><span>2027</span></div>
+        <table aria-label="Календарь на февраль 2027 года">
+          <thead><tr><th scope="col">Пн</th><th scope="col">Вт</th><th scope="col">Ср</th><th scope="col">Чт</th><th scope="col">Пт</th><th scope="col">Сб</th><th scope="col">Вс</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>1</td><td>2</td><td>3</td><td>4</td><td>5</td>
+              <td>
+                <time class="wedding-day" datetime="2027-02-06" aria-label="6 февраля, день свадьбы">
+                  <svg viewBox="0 0 100 83" aria-hidden="true">
+                    <path d="M51 25C47 13 37 5 27 5 12 4 3 14 3 27c0 12 7 22 17 31 12 10 26 18 42 22 11-11 21-24 29-38 5-9 8-16 7-24C96 7 89 2 81 3 70 3 58 13 51 25Z"/>
+                    <path class="second-stroke" d="M75 5c8 0 17 5 22 13M7 39c4 8 7 11 12 16"/>
+                  </svg>
+                  6
+                </time>
+              </td>
+              <td>7</td>
+            </tr>
+            <tr><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td></tr>
+            <tr><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td><td>21</td></tr>
+            <tr><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="venue section-pad" id="venue" aria-labelledby="venue-title">
+      <img class="venue-decoration venue-butterfly" src="assets/venue-butterfly.webp" alt="" loading="lazy" decoding="async">
+      <img class="venue-decoration venue-orchid" src="assets/venue-orchid.webp" alt="" loading="lazy" decoding="async">
+      <h2 class="display" id="venue-title">Локация</h2>
+      <figure class="venue-picture">
+        <img src="assets/venue-church.webp" alt="Акварельная иллюстрация фасада церкви" width="1200" height="1200" loading="lazy" decoding="async">
+      </figure>
+      <address>Кишинёв, ул. Вадул-луй-Водэ, 32</address>
+      <dl class="venue-details">
+        <div><dt>Сочетание</dt><dd>Церковь</dd></div>
+        <div><dt>Брачный пир</dt><dd>Банкетный зал</dd></div>
+      </dl>
+      <a class="button" href="https://yandex.md/maps/org/dom_molitvy_1_tserkvi_yevangelicheskikh_khristian_baptistov/126196905111/" target="_blank" rel="noopener">Открыть карту</a>
+    </section>
+
+    <section class="schedule section-pad" id="schedule" aria-labelledby="schedule-title">
+      <h2 class="script" id="schedule-title">Тайминг</h2>
+      <div class="schedule-art" aria-hidden="true"></div>
+      <div class="timeline-wrap">
+        <div class="timeline-thread" aria-hidden="true">
+          <svg viewBox="0 0 64 560" preserveAspectRatio="none">
+            <defs>
+              <path id="timeline-stroke" pathLength="1" vector-effect="non-scaling-stroke" d="M37 9 C13 46 12 70 33 104 S53 162 29 199 S13 250 35 283 S52 340 30 380 S14 433 36 469 S46 518 29 551"/>
+            </defs>
+            <use class="timeline-base" href="#timeline-stroke"/>
+            <use class="timeline-progress" href="#timeline-stroke"/>
+          </svg>
+          <span class="timeline-heart">♥</span>
+        </div>
+        <ol class="timeline">
+          <li><time datetime="2027-02-06T14:00:00+02:00">14:00</time><span>Венчание</span></li>
+          <li><time datetime="2027-02-06T15:00:00+02:00">15:00</time><span>Перерыв</span></li>
+          <li><time datetime="2027-02-06T15:30:00+02:00">15:30</time><span>Брачный пир · 1 часть</span></li>
+          <li><time datetime="2027-02-06T17:30:00+02:00">17:30</time><span>Перерыв</span></li>
+          <li><time datetime="2027-02-06T18:00:00+02:00">18:00</time><span>Брачный пир · 2 часть</span></li>
+          <li><time datetime="2027-02-06T20:00:00+02:00">20:00</time><span>Окончание вечера</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="dress" id="dress" aria-labelledby="dress-title">
+      <div class="dress-card">
+        <h2 class="script" id="dress-title">Дресс-код</h2>
+        <p>Будем рады, если вы выберете для своего образа один из оттенков нашей свадебной палитры.</p>
+        <ul class="swatches">
+          <li style="--swatch:#681e36"><span aria-hidden="true"></span>Бордовый</li>
+          <li style="--swatch:#d4b99e"><span aria-hidden="true"></span>Бежевый</li>
+          <li style="--swatch:#f7efdf"><span aria-hidden="true"></span>Молочный</li>
+          <li style="--swatch:#6b493c"><span aria-hidden="true"></span>Коричневый</li>
+          <li style="--swatch:#201c1c"><span aria-hidden="true"></span>Чёрный</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wishes wine" aria-labelledby="wishes-title">
+      <h2 id="wishes-title">Пожелание гостям</h2>
+      <p>Если у вас есть возможность, просим прийти без детей. Спасибо за понимание!</p>
+    </section>
+
+    <div class="closing">
+    <section class="reply section-pad" id="reply" aria-labelledby="reply-title">
+      <h2 class="script" id="reply-title"><span class="capital">А</span>нкета гостя</h2>
+      <p>Пожалуйста, сообщите, сможете ли вы быть с нами.</p>
+      <form method="post" action="https://script.google.com/macros/s/AKfycbwxdV1kSaDOIJzHX8ZeopLsx-jX5ph_nPSiE0GAtjbMPcFifjSgzTbQ56D_Zu1mJSV2Gg/exec">
+        <noscript><p>Для отправки анкеты включите JavaScript в браузере.</p></noscript>
+        <label for="guest">Имя и фамилия</label>
+        <input id="guest" name="guest" autocomplete="name" maxlength="120" required>
+        <fieldset>
+          <legend>Сможете ли вы присутствовать?</legend>
+          <label class="choice"><input type="radio" name="attendance" value="yes" required> Да, с радостью приду</label>
+          <label class="choice"><input type="radio" name="attendance" value="no"> Нет, к сожалению, не смогу</label>
+        </fieldset>
+        <button class="button" type="submit">Отправить ответ</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="countdown" id="countdown" aria-labelledby="timer-title">
+      <h2 class="display" id="timer-title">До нашей свадьбы осталось…</h2>
+      <div class="timer" role="timer" aria-live="off">
+        <div><span>—</span><small>дней</small></div>
+        <div><span>—</span><small>часов</small></div>
+        <div><span>—</span><small>минут</small></div>
+        <div><span>—</span><small>секунд</small></div>
+      </div>
+    </section>
+    </div>
+    <footer class="signature wine">
+      <p>С любовью,<br>Кирил и Олеся</p>
+    </footer>
+  </main>
+</body>
+</html>
